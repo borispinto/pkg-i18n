@@ -1,0 +1,33 @@
+{
+  "name": "pkg-i18n",
+  "version": "1.0.0",
+  "description": "Ecosistema canónico de internacionalización (i18n) para Asisnet - Soporte Frontend JavaScript/React",
+  "main": "./i18n_frontend/i18n_index.js",
+  "module": "./i18n_frontend/i18n_index.js",
+  "type": "module",
+  "files": [
+    "i18n_frontend"
+  ],
+  "exports": {
+    ".": {
+      "import": "./i18n_frontend/i18n_index.js",
+      "default": "./i18n_frontend/i18n_index.js"
+    }
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "i18n",
+    "t18n",
+    "react",
+    "asisnet"
+  ],
+  "author": "Boris Pinto <borispinto@gmail.com>",
+  "license": "MIT"
+}

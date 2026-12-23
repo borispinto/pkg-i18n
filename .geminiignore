@@ -1,0 +1,61 @@
+# Exclusiones de análisis e indexación para Antigravity / Gemini
+# Carpetas derivadas, dependencias, cachés y artefactos generados en ejecución
+
+# Entornos virtuales y dependencias
+.venv/
+venv/
+env/
+virtualenv/
+node_modules/
+.pnpm-store/
+vendor/
+
+# Cachés de Python, pruebas y análisis estático
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.hypothesis/
+.coverage
+htmlcov/
+
+# Compilación, empaquetado y distribución
+build/
+dist/
+out/
+target/
+*.egg-info/
+.eggs/
+wheels/
+release/
+
+# Cachés de frontend / Node (prevención)
+.cache/
+.parcel-cache/
+.eslintcache
+.turbo/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+
+# Metadatos internos de VCS e IDE
+.git/
+.idea/
+.vs/
+
+# Datos generados en ejecución, respaldos y logs del proyecto Condominio
+Datos/
+backups/
+logs/
+*.log
+*.bak
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
